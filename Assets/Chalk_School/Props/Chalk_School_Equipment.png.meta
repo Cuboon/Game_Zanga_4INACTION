@@ -1,0 +1,377 @@
+fileFormatVersion: 2
+guid: 99e8398cc1ba38c4cb1959e36505c043
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -5854389114521785727
+    second: Chalk_School_Equipment-removebg-preview_0
+  - first:
+      213: -4131613044737802225
+    second: Chalk_School_Equipment-removebg-preview_1
+  - first:
+      213: 6913337777411634181
+    second: Chalk_School_Equipment-removebg-preview_2
+  - first:
+      213: 6713236135648075539
+    second: Chalk_School_Equipment-removebg-preview_3
+  - first:
+      213: 942530429104984775
+    second: Chalk_School_Equipment-removebg-preview_4
+  - first:
+      213: 4633951573733286157
+    second: Chalk_School_Equipment-removebg-preview_5
+  - first:
+      213: -7008830618705797581
+    second: Chalk_School_Equipment-removebg-preview_6
+  - first:
+      213: -7058427559658690765
+    second: Chalk_School_Equipment-removebg-preview_7
+  - first:
+      213: -4687439878491155090
+    second: Chalk_School_Equipment-removebg-preview_8
+  - first:
+      213: -8026353867967898416
+    second: Chalk_School_Equipment-removebg-preview_9
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 205
+        width: 152
+        height: 100
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18ae3044e1801cea0800000000000000
+      internalID: -5854389114521785727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_1
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 208
+        width: 74
+        height: 95
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f00880773df89a6c0800000000000000
+      internalID: -4131613044737802225
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_2
+      rect:
+        serializedVersion: 2
+        x: 284
+        y: 211
+        width: 144
+        height: 90
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 504b8e2841c11ff50800000000000000
+      internalID: 6913337777411634181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_3
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 209
+        width: 80
+        height: 115
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31f9e9672b43a2d50800000000000000
+      internalID: 6713236135648075539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_4
+      rect:
+        serializedVersion: 2
+        x: 575
+        y: 202
+        width: 101
+        height: 129
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c29cc87e6a841d00800000000000000
+      internalID: 942530429104984775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_5
+      rect:
+        serializedVersion: 2
+        x: 7
+        y: 6
+        width: 129
+        height: 106
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d012cb2976a1f4040800000000000000
+      internalID: 4633951573733286157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_6
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 10
+        width: 127
+        height: 82
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ed829cfa1abbe90800000000000000
+      internalID: -7008830618705797581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_7
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 0
+        width: 83
+        height: 118
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33767b9188d6b0e90800000000000000
+      internalID: -7058427559658690765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_8
+      rect:
+        serializedVersion: 2
+        x: 455
+        y: 0
+        width: 86
+        height: 149
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e65d880044ed2feb0800000000000000
+      internalID: -4687439878491155090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Chalk_School_Equipment_9
+      rect:
+        serializedVersion: 2
+        x: 574
+        y: 2
+        width: 136
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dcd03abea9ac9090800000000000000
+      internalID: -8026353867967898416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 07b8bb67ecf116f42865687a3a9c4e6c
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Chalk_School_Equipment_0: -5854389114521785727
+      Chalk_School_Equipment_1: -4131613044737802225
+      Chalk_School_Equipment_2: 6913337777411634181
+      Chalk_School_Equipment_3: 6713236135648075539
+      Chalk_School_Equipment_4: 942530429104984775
+      Chalk_School_Equipment_5: 4633951573733286157
+      Chalk_School_Equipment_6: -7008830618705797581
+      Chalk_School_Equipment_7: -7058427559658690765
+      Chalk_School_Equipment_8: -4687439878491155090
+      Chalk_School_Equipment_9: -8026353867967898416
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
