@@ -145,7 +145,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_0
+      name: Chalk_Classroom_Tileset_0
       rect:
         serializedVersion: 2
         x: 0
@@ -153,7 +153,7 @@ TextureImporter:
         width: 113
         height: 113
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -167,7 +167,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_1
+      name: Chalk_Classroom_Tileset_1
       rect:
         serializedVersion: 2
         x: 130
@@ -175,7 +175,7 @@ TextureImporter:
         width: 115
         height: 110
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -189,7 +189,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_2
+      name: Chalk_Classroom_Tileset_2
       rect:
         serializedVersion: 2
         x: 264
@@ -197,7 +197,7 @@ TextureImporter:
         width: 111
         height: 113
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -211,7 +211,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_3
+      name: Chalk_Classroom_Tileset_3
       rect:
         serializedVersion: 2
         x: 394
@@ -219,7 +219,7 @@ TextureImporter:
         width: 113
         height: 111
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -233,7 +233,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_4
+      name: Chalk_Classroom_Tileset_4
       rect:
         serializedVersion: 2
         x: 2
@@ -241,7 +241,7 @@ TextureImporter:
         width: 111
         height: 111
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -255,7 +255,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_5
+      name: Chalk_Classroom_Tileset_5
       rect:
         serializedVersion: 2
         x: 131
@@ -263,7 +263,7 @@ TextureImporter:
         width: 115
         height: 110
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -277,7 +277,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_6
+      name: Chalk_Classroom_Tileset_6
       rect:
         serializedVersion: 2
         x: 264
@@ -285,7 +285,7 @@ TextureImporter:
         width: 113
         height: 112
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -299,7 +299,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_7
+      name: Chalk_Classroom_Tileset_7
       rect:
         serializedVersion: 2
         x: 397
@@ -307,7 +307,7 @@ TextureImporter:
         width: 112
         height: 112
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -321,7 +321,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_8
+      name: Chalk_Classroom_Tileset_8
       rect:
         serializedVersion: 2
         x: 0
@@ -329,7 +329,7 @@ TextureImporter:
         width: 111
         height: 110
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -343,7 +343,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_9
+      name: Chalk_Classroom_Tileset_9
       rect:
         serializedVersion: 2
         x: 130
@@ -351,7 +351,7 @@ TextureImporter:
         width: 115
         height: 110
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -365,7 +365,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_10
+      name: Chalk_Classroom_Tileset_10
       rect:
         serializedVersion: 2
         x: 266
@@ -373,7 +373,7 @@ TextureImporter:
         width: 109
         height: 114
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -387,15 +387,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_11
+      name: Chalk_Classroom_Tileset_11
       rect:
         serializedVersion: 2
         x: 396
-        y: 130
+        y: 129
         width: 113
         height: 112
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -409,7 +409,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_12
+      name: Chalk_Classroom_Tileset_12
       rect:
         serializedVersion: 2
         x: 0
@@ -417,7 +417,7 @@ TextureImporter:
         width: 112
         height: 110
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -431,7 +431,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_13
+      name: Chalk_Classroom_Tileset_13
       rect:
         serializedVersion: 2
         x: 131
@@ -439,7 +439,7 @@ TextureImporter:
         width: 119
         height: 115
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -453,7 +453,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_14
+      name: Chalk_Classroom_Tileset_14
       rect:
         serializedVersion: 2
         x: 266
@@ -461,7 +461,7 @@ TextureImporter:
         width: 110
         height: 111
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -475,7 +475,7 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: Chalk_Classroom_Tileset-removebg-preview_15
+      name: Chalk_Classroom_Tileset_15
       rect:
         serializedVersion: 2
         x: 395
@@ -483,7 +483,7 @@ TextureImporter:
         width: 113
         height: 113
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -500,7 +500,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: a752ec6abda7bca44b856506cf3c3e98
     internalID: 0
     vertices: []
     indices: 
@@ -510,22 +510,22 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Chalk_Classroom_Tileset-removebg-preview_0: 6279445933787808949
-      Chalk_Classroom_Tileset-removebg-preview_1: 4966337881622072692
-      Chalk_Classroom_Tileset-removebg-preview_10: 3589360098315557309
-      Chalk_Classroom_Tileset-removebg-preview_11: 59001287611072147
-      Chalk_Classroom_Tileset-removebg-preview_12: 8907611330715067522
-      Chalk_Classroom_Tileset-removebg-preview_13: 5865405316842530512
-      Chalk_Classroom_Tileset-removebg-preview_14: 9145814419786631777
-      Chalk_Classroom_Tileset-removebg-preview_15: 6742563076843103698
-      Chalk_Classroom_Tileset-removebg-preview_2: 5189060614747231437
-      Chalk_Classroom_Tileset-removebg-preview_3: 7785878235634859596
-      Chalk_Classroom_Tileset-removebg-preview_4: 6265109386558807270
-      Chalk_Classroom_Tileset-removebg-preview_5: -3845940987208006353
-      Chalk_Classroom_Tileset-removebg-preview_6: -3705462382558227910
-      Chalk_Classroom_Tileset-removebg-preview_7: 5046382055783701733
-      Chalk_Classroom_Tileset-removebg-preview_8: -3788025906420664586
-      Chalk_Classroom_Tileset-removebg-preview_9: 6366729816452190590
+      Chalk_Classroom_Tileset_0: 6279445933787808949
+      Chalk_Classroom_Tileset_1: 4966337881622072692
+      Chalk_Classroom_Tileset_10: 3589360098315557309
+      Chalk_Classroom_Tileset_11: 59001287611072147
+      Chalk_Classroom_Tileset_12: 8907611330715067522
+      Chalk_Classroom_Tileset_13: 5865405316842530512
+      Chalk_Classroom_Tileset_14: 9145814419786631777
+      Chalk_Classroom_Tileset_15: 6742563076843103698
+      Chalk_Classroom_Tileset_2: 5189060614747231437
+      Chalk_Classroom_Tileset_3: 7785878235634859596
+      Chalk_Classroom_Tileset_4: 6265109386558807270
+      Chalk_Classroom_Tileset_5: -3845940987208006353
+      Chalk_Classroom_Tileset_6: -3705462382558227910
+      Chalk_Classroom_Tileset_7: 5046382055783701733
+      Chalk_Classroom_Tileset_8: -3788025906420664586
+      Chalk_Classroom_Tileset_9: 6366729816452190590
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
